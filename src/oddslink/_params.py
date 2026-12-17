@@ -9,8 +9,8 @@ from urllib.parse import quote
 ListParam = Union[str, Sequence[str]]
 """A list of keys, or one comma-separated string."""
 
-TimeParam = Union[str, datetime]
-"""An ISO 8601 string, or a datetime (naive datetimes are taken as UTC)."""
+TimeParam = Union[str, int, datetime]
+"""An ISO 8601 string, a datetime (naive ones are taken as UTC), or Unix seconds (history only)."""
 
 Devig = Union[bool, str]
 """True, False, or a method: "power", "multiplicative", "shin", "additive"."""

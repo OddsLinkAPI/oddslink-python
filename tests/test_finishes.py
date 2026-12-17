@@ -73,3 +73,12 @@ def test_replay_keeps_team_total_sides_apart() -> None:
     )
     pts = oddslink.replay(s).bookmakers[0].markets[0].points
     assert len(pts[0].outcomes) == 2
+
+
+@pytest.mark.parametrize("body", ["<html>", '{"error": 1}'])
+def test_unreadable_200_is_an_oddslink_error(api: Any, body: str) -> None:
+    mock = Mock(httpx.Response(200, text=body))
+    with pytest.raises(OddsLinkError, match="Could not read the answer") as info:
+        api.run(mock, SPORTS)
+    assert info.value.status_code == 200
+    assert mock.count == 1

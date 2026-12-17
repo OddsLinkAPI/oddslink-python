@@ -95,7 +95,7 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     try:
         with OddsLink() as client:
             result = _run(client, args)
-    except OddsLinkError as exc:
+    except (OddsLinkError, ValueError) as exc:
         print(f"oddslink: error: {exc}", file=sys.stderr)
         return 1
     json.dump(_plain(result), sys.stdout, indent=2)

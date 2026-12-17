@@ -117,7 +117,7 @@ class AsyncOddsLink:
                 raise err from exc
             self.last_rate_limit = _http.RateLimit.from_headers(response.headers)
             if response.is_success:
-                return parse(response.json())
+                return _http.read_body(response, parse)
             if attempt < self.max_retries and _http.should_retry(response):
                 await self._sleep(_http.retry_delay(attempt, response))
                 attempt += 1

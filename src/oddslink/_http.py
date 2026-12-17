@@ -11,7 +11,7 @@ import httpx
 from pydantic import BaseModel, TypeAdapter
 
 from ._version import __version__
-from .errors import AuthenticationError, OddsLinkConnectionError, error_code
+from .errors import AuthenticationError, OddsLinkConnectionError, OddsLinkError, error_code
 
 DEFAULT_BASE_URL = "https://oddslink.app"
 DEFAULT_TIMEOUT = 30.0
@@ -23,6 +23,7 @@ BACKOFF_CAP = 30.0
 MAX_WAIT = 60.0
 
 M = TypeVar("M", bound=BaseModel)
+R = TypeVar("R")
 
 
 @dataclass(frozen=True)
@@ -90,6 +91,19 @@ def should_retry(response: httpx.Response) -> bool:
     if status == 503:
         return error_code(response) == "ODDS_UNAVAILABLE"
     return status in (500, 502, 504)
+
+
+def read_body(response: httpx.Response, parse: Callable[[Any], R]) -> R:
+    """Parse a 2xx answer. Bad JSON or an unexpected shape becomes an OddsLinkError."""
+    try:
+        return parse(response.json())
+    except ValueError as exc:  # JSONDecodeError and pydantic's ValidationError
+        raise OddsLinkError(
+            f"Could not read the answer from {response.request.url.path}: {exc}",
+            status_code=response.status_code,
+            request_id=response.headers.get("x-request-id"),
+            headers=response.headers,
+        ) from exc
 
 
 def connection_error(exc: Exception, api_key: str) -> OddsLinkConnectionError:

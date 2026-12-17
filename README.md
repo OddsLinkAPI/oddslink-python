@@ -4,7 +4,7 @@ Official Python client for the OddsLink API: odds from 50+ sportsbooks and excha
 
 [![PyPI](https://img.shields.io/pypi/v/oddslink.svg)](https://pypi.org/project/oddslink/)
 [![CI](https://github.com/OddsLinkAPI/oddslink-python/actions/workflows/ci.yml/badge.svg)](https://github.com/OddsLinkAPI/oddslink-python/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/OddsLinkAPI/oddslink-python/blob/main/LICENSE)
 
 Every book is a column on one shared fixture: moneylines, spreads, totals, period markets,
 player props, live and final scores, and recorded history with openers, closing lines and CLV.
@@ -96,7 +96,7 @@ kept: read them as attributes or from `model.model_extra`. Values from open list
 
 ## Examples
 
-Runnable versions are in [`examples/`](examples/).
+Runnable versions are in [`examples/`](https://github.com/OddsLinkAPI/oddslink-python/tree/main/examples).
 
 ### Best price across books
 
@@ -282,4 +282,4 @@ Prints JSON. Reads `ODDSLINK_API_KEY`. Exits non-zero on an error, with the mess
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+MIT. See [LICENSE](https://github.com/OddsLinkAPI/oddslink-python/blob/main/LICENSE).
