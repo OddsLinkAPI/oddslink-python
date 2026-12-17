@@ -278,7 +278,7 @@ Prints JSON. Reads `ODDSLINK_API_KEY`. Exits non-zero on an error, with the mess
 - API reference: [oddslink.app/docs/api-reference](https://oddslink.app/docs/api-reference/)
 - Errors: [oddslink.app/docs/errors](https://oddslink.app/docs/errors/)
 - Free API key: [oddslink.app/pricing](https://oddslink.app/pricing/)
-- JavaScript/TypeScript client: [OddsLinkAPI/oddslink-js](https://github.com/OddsLinkAPI/oddslink-js) (not on npm yet)
+- JavaScript/TypeScript client: `npm install oddslink` ([OddsLinkAPI/oddslink-js](https://github.com/OddsLinkAPI/oddslink-js))
 
 ## License
 
