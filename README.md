@@ -124,8 +124,8 @@ from oddslink import OddsLink
 client = OddsLink()
 page = client.historical.events(
     "nfl",
-    commence_time_from="2026-09-01T00:00:00Z",
-    commence_time_to="2026-09-30T00:00:00Z",
+    commence_time_from="2026-12-11T00:00:00Z",
+    commence_time_to="2026-12-17T00:00:00Z",
 )
 event = page.events[0]
 series = client.historical.odds_series("nfl", event.id, markets="spreads", bookmakers="pinnacle")

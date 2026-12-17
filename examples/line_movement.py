@@ -8,8 +8,8 @@ from oddslink import OddsLink
 with OddsLink() as client:
     page = client.historical.events(
         "nfl",
-        commence_time_from="2026-09-01T00:00:00Z",
-        commence_time_to="2026-09-30T00:00:00Z",
+        commence_time_from="2026-12-11T00:00:00Z",
+        commence_time_to="2026-12-17T00:00:00Z",
     )
     if not page.events:
         raise SystemExit("no archived games in that window")
