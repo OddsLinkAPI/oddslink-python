@@ -13,11 +13,11 @@ from oddslink import OddsLink, OddsLinkConnectionError, OddsLinkError
 SPORTS = lambda c: c.sports.list()  # noqa: E731
 
 
-def test_503_other_code_not_retried(api: Any) -> None:
-    mock = Mock(error(503, "INTERNAL_ERROR"))
-    with pytest.raises(OddsLinkError):
-        api.run(mock, SPORTS)
-    assert mock.count == 1
+def test_any_503_is_retried(api: Any) -> None:
+    mock = Mock(error(503, "SNAPSHOT_UNAVAILABLE", {"Retry-After": "2"}), reply(200, []))
+    api.run(mock, SPORTS)
+    assert mock.count == 2
+    assert api.sleeps == [2.0]
 
 
 def test_connection_error_redacts_key(api: Any) -> None:

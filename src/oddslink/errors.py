@@ -136,7 +136,7 @@ class ServerError(OddsLinkError):
 
 
 class OddsUnavailableError(ServerError):
-    """503 ODDS_UNAVAILABLE: retried automatically, honouring Retry-After."""
+    """503 (ODDS_UNAVAILABLE and any other): retried automatically, honouring Retry-After."""
 
     @property
     def retry_after(self) -> Optional[float]:

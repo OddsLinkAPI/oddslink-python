@@ -83,14 +83,11 @@ def default_headers(api_key: str) -> dict[str, str]:
 
 
 def should_retry(response: httpx.Response) -> bool:
-    """429 SPEED_LIMIT, 503 ODDS_UNAVAILABLE, 500, 502, 504.
-    Never 429 ALLOWANCE_SPENT, another 503 code, or other 4xx."""
+    """429 SPEED_LIMIT, 500, 502, 503, 504. Never 429 ALLOWANCE_SPENT or other 4xx."""
     status = response.status_code
     if status == 429:
         return error_code(response) == "SPEED_LIMIT"
-    if status == 503:
-        return error_code(response) == "ODDS_UNAVAILABLE"
-    return status in (500, 502, 504)
+    return status in (500, 502, 503, 504)
 
 
 def read_body(response: httpx.Response, parse: Callable[[Any], R]) -> R:

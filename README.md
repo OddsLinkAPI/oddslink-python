@@ -215,7 +215,7 @@ Every error is an `oddslink.OddsLinkError` with `status_code`, `code`, `message`
 | 422 | `INVALID_BOOKMAKER` | `InvalidBookmakerError` (`.valid_bookmakers`) |
 | 429 | `SPEED_LIMIT` | `RateLimitError` (retried) |
 | 429 | `ALLOWANCE_SPENT` | `AllowanceSpentError` (not retried) |
-| 503 | `ODDS_UNAVAILABLE` | `OddsUnavailableError` (retried) |
+| 503 | `ODDS_UNAVAILABLE` and any other 503 | `OddsUnavailableError` (retried) |
 | 5xx | `INTERNAL_ERROR`, ... | `ServerError` (500, 502, 504 retried) |
 | none | network error or timeout | `OddsLinkConnectionError` (retried) |
 
