@@ -1,0 +1,40 @@
+[
+  {
+    "key": "draftkings",
+    "title": "DraftKings",
+    "kind": "sportsbook",
+    "sports": [
+      "mlb",
+      "mma",
+      "nba",
+      "ncaab",
+      "ncaaf",
+      "nfl",
+      "nhl",
+      "soccer",
+      "tennis",
+      "wnba"
+    ],
+    "has_player_props": true,
+    "size_kind": null
+  },
+  {
+    "key": "kalshi",
+    "title": "Kalshi",
+    "kind": "prediction_market",
+    "sports": [
+      "mlb",
+      "mma",
+      "nba",
+      "ncaab",
+      "ncaaf",
+      "nfl",
+      "nhl",
+      "soccer",
+      "tennis",
+      "wnba"
+    ],
+    "has_player_props": true,
+    "size_kind": "resting_depth"
+  }
+]

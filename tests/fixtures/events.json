@@ -1,0 +1,20 @@
+[
+  {
+    "id": "nfl:atlantafalcons-carolinapanthers:2026-09-20",
+    "sport_key": "nfl",
+    "sport_title": "NFL",
+    "commence_time": "2026-09-20T17:00:00.000Z",
+    "is_live": false,
+    "home_team": "Atlanta Falcons",
+    "away_team": "Carolina Panthers"
+  },
+  {
+    "id": "nfl:baltimoreravens-neworleanssaints:2026-09-20",
+    "sport_key": "nfl",
+    "sport_title": "NFL",
+    "commence_time": "2026-09-20T17:00:00.000Z",
+    "is_live": false,
+    "home_team": "Baltimore Ravens",
+    "away_team": "New Orleans Saints"
+  }
+]

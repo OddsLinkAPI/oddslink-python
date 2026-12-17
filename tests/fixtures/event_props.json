@@ -1,0 +1,48 @@
+{
+  "id": "nfl:atlantafalcons-carolinapanthers:2026-09-20",
+  "sport_key": "nfl",
+  "sport_title": "NFL",
+  "commence_time": "2026-09-20T17:00:00.000Z",
+  "is_live": false,
+  "home_team": "Atlanta Falcons",
+  "away_team": "Carolina Panthers",
+  "props": [
+    {
+      "bookmaker": {
+        "key": "betrivers",
+        "title": "BetRivers",
+        "link": "https://ny.betrivers.com/?page=sportsbook#event/1022761843",
+        "last_update": "2026-09-18T18:07:25.000Z"
+      },
+      "player": "Bijan Robinson",
+      "stat": "player_anytime_td",
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": -195
+        }
+      ]
+    },
+    {
+      "bookmaker": {
+        "key": "bovada",
+        "title": "Bovada",
+        "last_update": "2026-09-18T18:07:31.000Z"
+      },
+      "player": "Bryce Young",
+      "stat": "player_pass_yds",
+      "point": 224.5,
+      "outcomes": [
+        {
+          "name": "Over",
+          "price": -115
+        },
+        {
+          "name": "Under",
+          "price": -105
+        }
+      ]
+    }
+  ],
+  "unmatched_bookmakers": []
+}

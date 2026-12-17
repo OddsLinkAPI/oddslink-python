@@ -1,0 +1,237 @@
+{
+  "BAD_REQUEST": {
+    "error": {
+      "code": "BAD_REQUEST",
+      "message": "commenceTimeFrom is not a valid ISO-8601 timestamp.",
+      "docs_url": "https://oddslink.app/docs/errors/#bad-request",
+      "request_id": "req_01hz8k3z9e2v6w1x"
+    }
+  },
+  "PLAN_REQUIRED": {
+    "error": {
+      "code": "PLAN_REQUIRED",
+      "message": "Props require the Growth plan or above.",
+      "docs_url": "https://oddslink.app/docs/errors/#plan-required",
+      "request_id": "req_01hz8k4c3h5y9z4a",
+      "current_plan": "starter",
+      "required_plan": "growth"
+    }
+  },
+  "UNKNOWN_EVENT": {
+    "error": {
+      "code": "UNKNOWN_EVENT",
+      "message": "Unknown fixture id for nfl: nfl:atlantafalcons-carolinapanthers:2026-09-27",
+      "docs_url": "https://oddslink.app/docs/errors/#unknown-event",
+      "request_id": "req_01hz8k4d6m8b2c7d"
+    }
+  },
+  "UNKNOWN_SPORT": {
+    "error": {
+      "code": "UNKNOWN_SPORT",
+      "message": "Unknown sport key: basketbal_nba",
+      "docs_url": "https://oddslink.app/docs/errors/#unknown-sport",
+      "request_id": "req_01hz8k4d7n9c3d8e"
+    }
+  },
+  "INVALID_MARKET": {
+    "error": {
+      "code": "INVALID_MARKET",
+      "message": "Invalid markets: not_a_market",
+      "docs_url": "https://oddslink.app/docs/errors/#invalid-market",
+      "request_id": "req_01hz8k4e5k7a1b6c"
+    }
+  },
+  "INTERNAL_ERROR": {
+    "error": {
+      "code": "INTERNAL_ERROR",
+      "message": "Something went wrong on our side. It has been logged.",
+      "docs_url": "https://oddslink.app/docs/errors/#internal-error",
+      "request_id": "req_01hz8k4h8n0d4e9f"
+    }
+  },
+  "MISSING_KEY": {
+    "error": {
+      "code": "MISSING_KEY",
+      "message": "X-API-Key header is missing.",
+      "docs_url": "https://oddslink.app/docs/errors/#missing-key",
+      "request_id": "req_01hz8k4a1f3w7x2y"
+    }
+  },
+  "INVALID_KEY": {
+    "error": {
+      "code": "INVALID_KEY",
+      "message": "API key is not valid.",
+      "docs_url": "https://oddslink.app/docs/errors/#invalid-key",
+      "request_id": "req_01hz8k4b2g4x8y3z"
+    }
+  },
+  "SPEED_LIMIT": {
+    "error": {
+      "code": "SPEED_LIMIT",
+      "message": "Speed limit exceeded: 10 requests/second on the Growth plan.",
+      "docs_url": "https://oddslink.app/docs/errors/#speed-limit",
+      "request_id": "req_01hz8k4f7m9c3d8f"
+    }
+  },
+  "NOT_FOUND": {
+    "error": {
+      "code": "NOT_FOUND",
+      "message": "Not Found",
+      "docs_url": "https://oddslink.app/docs/errors/#not-found",
+      "request_id": "req_01hz8k4d4j6z0a5b"
+    }
+  },
+  "ALLOWANCE_SPENT": {
+    "error": {
+      "code": "ALLOWANCE_SPENT",
+      "message": "Monthly allowance of 100000 requests used. Resets 2026-10-01.",
+      "docs_url": "https://oddslink.app/docs/errors/#allowance-spent",
+      "request_id": "req_01hz8k4g7m9c3d8e"
+    }
+  },
+  "ODDS_UNAVAILABLE": {
+    "error": {
+      "code": "ODDS_UNAVAILABLE",
+      "message": "No built prices are available yet.",
+      "docs_url": "https://oddslink.app/docs/errors/#odds-unavailable",
+      "request_id": "req_example"
+    }
+  },
+  "SNAPSHOT_UNAVAILABLE": {
+    "error": {
+      "code": "SNAPSHOT_UNAVAILABLE",
+      "message": "odds data could not be read right now; retry shortly",
+      "docs_url": "https://oddslink.app/docs/errors/#snapshot-unavailable",
+      "request_id": "req_01J8Z5Q2K9V3N7M4"
+    }
+  },
+  "INVALID_STORED_COMMENCE_TIME": {
+    "error": {
+      "code": "INVALID_STORED_COMMENCE_TIME",
+      "message": "Select an exact stored kickoff.",
+      "docs_url": "https://oddslink.app/docs/errors/#invalid-stored-commence-time",
+      "request_id": "req_example"
+    }
+  },
+  "INVALID_CURSOR": {
+    "error": {
+      "code": "INVALID_CURSOR",
+      "message": "Cursor is invalid or belongs to different filters.",
+      "docs_url": "https://oddslink.app/docs/errors/#invalid-cursor",
+      "request_id": "req_example"
+    }
+  },
+  "INVALID_PARAMETER": {
+    "error": {
+      "code": "INVALID_PARAMETER",
+      "message": "Use an ISO timestamp with timezone or Unix seconds.",
+      "docs_url": "https://oddslink.app/docs/errors/#invalid-parameter",
+      "request_id": "req_example"
+    }
+  },
+  "INVALID_BOOKMAKER": {
+    "error": {
+      "code": "INVALID_BOOKMAKER",
+      "message": "Unknown bookmaker 'DraftKings'; did you mean draftkings? Valid keys are listed in error.valid_bookmakers.",
+      "valid_bookmakers": [
+        "1xbet",
+        "4casters",
+        "888sport",
+        "ballybet",
+        "bet105",
+        "bet365",
+        "betano",
+        "betfair",
+        "betmgm",
+        "betonline",
+        "betopenly",
+        "betr",
+        "betrivers",
+        "betus",
+        "betvictor",
+        "betway",
+        "bovada",
+        "bwin",
+        "caesars",
+        "circa",
+        "cloudbet",
+        "courtside",
+        "draftkings",
+        "fanatics",
+        "fanaticsmarkets",
+        "fanduel",
+        "fliff",
+        "hardrock",
+        "kalshi",
+        "ladbrokes",
+        "lowvig",
+        "matchbook",
+        "novig",
+        "paddypower",
+        "pinnacle",
+        "polymarket",
+        "prizepicks",
+        "prophetx",
+        "rainbet",
+        "rebet",
+        "sbobet",
+        "shuffle",
+        "skybet",
+        "sportbet",
+        "stake",
+        "sxbet",
+        "thescore",
+        "thunderpick",
+        "underdog",
+        "unibet",
+        "williamhill"
+      ],
+      "docs_url": "https://oddslink.app/docs/errors/#invalid-bookmaker",
+      "request_id": "req_example"
+    }
+  },
+  "AMBIGUOUS_EVENT": {
+    "error": {
+      "code": "AMBIGUOUS_EVENT",
+      "message": "Select a stored kickoff with storedCommenceTime.",
+      "stored_commence_times": [
+        1790528400,
+        1790539200
+      ],
+      "docs_url": "https://oddslink.app/docs/errors/#ambiguous-event",
+      "request_id": "req_example"
+    }
+  },
+  "MISSING_SESSION": {
+    "error": {
+      "code": "MISSING_SESSION",
+      "message": "Sign in and try again.",
+      "docs_url": "https://oddslink.app/docs/errors/#missing-session",
+      "request_id": "req_01hz8k4b9h5y0z1a"
+    }
+  },
+  "INVALID_SESSION": {
+    "error": {
+      "code": "INVALID_SESSION",
+      "message": "Your session has expired. Sign in again.",
+      "docs_url": "https://oddslink.app/docs/errors/#invalid-session",
+      "request_id": "req_01hz8k4c0j6z1a2b"
+    }
+  },
+  "BILLING_UNAVAILABLE": {
+    "error": {
+      "code": "BILLING_UNAVAILABLE",
+      "message": "could not reach the billing provider; try again",
+      "docs_url": "https://oddslink.app/docs/errors/#billing-unavailable",
+      "request_id": "req_01J8Z5Q2K9V3N7M4"
+    }
+  },
+  "BILLING_NOT_CONFIGURED": {
+    "error": {
+      "code": "BILLING_NOT_CONFIGURED",
+      "message": "billing is not configured on this deployment",
+      "docs_url": "https://oddslink.app/docs/errors/#billing-not-configured",
+      "request_id": "req_01J8Z5Q2K9V3N7M4"
+    }
+  }
+}

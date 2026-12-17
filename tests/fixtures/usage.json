@@ -1,0 +1,9 @@
+{
+  "plan": "growth",
+  "requests_allowance": 100000,
+  "requests_used_this_period": 43112,
+  "period_resets_at": "2026-10-01T00:00:00.000Z",
+  "speed_limit_per_second": 10,
+  "requests_last_second": 3,
+  "measured_at": "2026-09-25T14:03:11.000Z"
+}

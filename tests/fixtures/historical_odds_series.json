@@ -1,0 +1,82 @@
+{
+  "id": "nfl:atlantafalcons-carolinapanthers:2026-09-20",
+  "sport_key": "nfl",
+  "sport_title": "NFL",
+  "commence_time": "2026-09-20T17:00:00.000Z",
+  "is_live": false,
+  "home_team": "Atlanta Falcons",
+  "away_team": "Carolina Panthers",
+  "archive_from": "2026-09-01T00:00:00.000Z",
+  "bookmakers": [
+    {
+      "key": "draftkings",
+      "title": "DraftKings",
+      "markets": [
+        {
+          "key": "spreads",
+          "movement": "recorded",
+          "points": [
+            {
+              "recorded_at": "2026-09-15T14:00:03.000Z",
+              "outcomes": [
+                {
+                  "name": "Atlanta Falcons",
+                  "price": -110,
+                  "point": 3.0
+                },
+                {
+                  "name": "Carolina Panthers",
+                  "price": -110,
+                  "point": -3.0
+                }
+              ]
+            },
+            {
+              "recorded_at": "2026-09-18T18:08:20.000Z",
+              "outcomes": [
+                {
+                  "name": "Atlanta Falcons",
+                  "price": 100,
+                  "point": 2.5
+                },
+                {
+                  "name": "Carolina Panthers",
+                  "price": -120,
+                  "point": -2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "totals",
+          "movement": "no_movement",
+          "points": [
+            {
+              "recorded_at": "2026-09-15T14:00:03.000Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": -108,
+                  "point": 43.5
+                },
+                {
+                  "name": "Under",
+                  "price": -112,
+                  "point": 43.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "h2h",
+          "period": "1h",
+          "movement": "not_recorded",
+          "points": []
+        }
+      ]
+    }
+  ],
+  "unmatched_bookmakers": []
+}

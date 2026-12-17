@@ -1,0 +1,29 @@
+[
+  {
+    "id": "soccer:arsenal-chelsea:2026-12-02",
+    "sport_key": "soccer",
+    "commence_time": "2026-12-02T20:00:00.000Z",
+    "home_team": "Arsenal",
+    "away_team": "Chelsea",
+    "score": {
+      "home": 1,
+      "away": 0,
+      "period": "2H",
+      "clock": "67:12",
+      "updated_at": "2026-12-02T21:40:02.000Z"
+    }
+  },
+  {
+    "id": "soccer:fulham-everton:2026-12-01",
+    "sport_key": "soccer",
+    "commence_time": "2026-12-01T19:00:00.000Z",
+    "home_team": "Fulham",
+    "away_team": "Everton",
+    "score": {
+      "home": 2,
+      "away": 2,
+      "updated_at": "2026-12-01T20:53:00.000Z",
+      "final": true
+    }
+  }
+]

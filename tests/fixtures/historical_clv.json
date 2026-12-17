@@ -1,0 +1,26 @@
+{
+  "id": "nfl:atlantafalcons-carolinapanthers:2026-09-20",
+  "sport_key": "nfl",
+  "sport_title": "NFL",
+  "commence_time": "2026-09-20T17:00:00.000Z",
+  "home_team": "Atlanta Falcons",
+  "away_team": "Carolina Panthers",
+  "bet": {
+    "bookmaker": "draftkings",
+    "market": "h2h",
+    "outcome": "Carolina Panthers",
+    "price": 110
+  },
+  "status": "ok",
+  "reference": {
+    "bookmaker": "pinnacle",
+    "used_fallback": false
+  },
+  "closing": {
+    "price": -110,
+    "fair_price": -105,
+    "recorded_at": "2026-09-20T16:59:30.000Z"
+  },
+  "clv": 10.0,
+  "clv_fair": 7.53
+}

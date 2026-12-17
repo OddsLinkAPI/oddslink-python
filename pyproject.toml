@@ -1,0 +1,85 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "oddslink"
+dynamic = ["version"]
+description = "Official Python client for the OddsLink API: odds from 50+ sportsbooks and exchanges in one JSON API."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+authors = [{ name = "OddsLink" }]
+keywords = [
+  "odds",
+  "odds-api",
+  "sports-odds",
+  "sports-betting",
+  "betting-odds",
+  "sportsbook",
+  "pinnacle",
+  "draftkings",
+  "fanduel",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Typing :: Typed",
+]
+dependencies = ["httpx>=0.25,<1", "pydantic>=2.5,<3"]
+
+[project.optional-dependencies]
+dev = [
+  "build",
+  "mypy",
+  "pytest",
+  "pytest-socket",
+  "respx",
+  "ruff",
+  "twine",
+]
+
+[project.urls]
+Homepage = "https://oddslink.app"
+Documentation = "https://oddslink.app/docs/"
+"API reference" = "https://oddslink.app/docs/api-reference/"
+Source = "https://github.com/OddsLinkAPI/oddslink-python"
+Changelog = "https://github.com/OddsLinkAPI/oddslink-python/blob/main/CHANGELOG.md"
+
+[project.scripts]
+oddslink = "oddslink.cli:main"
+
+[tool.hatch.version]
+path = "src/oddslink/_version.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/oddslink"]
+
+[tool.hatch.build.targets.sdist]
+include = ["/src", "/tests", "/examples", "README.md", "CHANGELOG.md", "LICENSE"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py39"
+extend-exclude = ["spec"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B"]
+
+[tool.mypy]
+python_version = "3.10"
+strict = true
+plugins = ["pydantic.mypy"]
+
+[tool.pytest.ini_options]
+addopts = "--disable-socket --allow-unix-socket"
+testpaths = ["tests"]

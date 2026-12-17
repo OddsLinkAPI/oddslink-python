@@ -1,0 +1,142 @@
+{
+  "id": "nfl:atlantafalcons-carolinapanthers:2026-09-20",
+  "sport_key": "nfl",
+  "sport_title": "NFL",
+  "commence_time": "2026-09-20T17:00:00.000Z",
+  "is_live": false,
+  "home_team": "Atlanta Falcons",
+  "away_team": "Carolina Panthers",
+  "bookmakers": [
+    {
+      "key": "bovada",
+      "title": "Bovada",
+      "link": "https://www.bovada.lv/sports/football/nfl/carolina-panthers-atlanta-falcons-202609201300",
+      "last_update": "2026-09-18T18:09:03.000Z",
+      "markets": [
+        {
+          "key": "h2h",
+          "period": "1h",
+          "last_update": "2026-09-18T18:09:03.000Z",
+          "outcomes": [
+            {
+              "name": "Atlanta Falcons",
+              "price": 112
+            },
+            {
+              "name": "Carolina Panthers",
+              "price": -136
+            }
+          ]
+        },
+        {
+          "key": "spreads",
+          "last_update": "2026-09-18T18:09:03.000Z",
+          "outcomes": [
+            {
+              "name": "Atlanta Falcons",
+              "price": -120,
+              "point": 1.5,
+              "main": true
+            },
+            {
+              "name": "Carolina Panthers",
+              "price": 100,
+              "point": -1.5,
+              "main": true
+            },
+            {
+              "name": "Atlanta Falcons",
+              "price": -175,
+              "point": 5.5,
+              "main": false
+            },
+            {
+              "name": "Carolina Panthers",
+              "price": 145,
+              "point": -5.5,
+              "main": false
+            },
+            {
+              "name": "Atlanta Falcons",
+              "price": 120,
+              "point": -0.5,
+              "main": false
+            },
+            {
+              "name": "Carolina Panthers",
+              "price": -145,
+              "point": 0.5,
+              "main": false
+            }
+          ]
+        },
+        {
+          "key": "team_totals",
+          "last_update": "2026-09-18T18:08:40.000Z",
+          "outcomes": [
+            {
+              "name": "Over",
+              "description": "Atlanta Falcons",
+              "price": -111,
+              "point": 20.5,
+              "main": true
+            },
+            {
+              "name": "Under",
+              "description": "Atlanta Falcons",
+              "price": -115,
+              "point": 20.5,
+              "main": true
+            }
+          ]
+        },
+        {
+          "key": "team_totals",
+          "last_update": "2026-09-18T18:08:40.000Z",
+          "outcomes": [
+            {
+              "name": "Over",
+              "description": "Carolina Panthers",
+              "price": -110,
+              "point": 23.5,
+              "main": true
+            },
+            {
+              "name": "Under",
+              "description": "Carolina Panthers",
+              "price": -116,
+              "point": 23.5,
+              "main": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "draftkings",
+      "title": "DraftKings",
+      "last_update": null,
+      "markets": [
+        {
+          "key": "spreads",
+          "last_update": null,
+          "outcomes": [
+            {
+              "name": "Atlanta Falcons",
+              "price": -108,
+              "point": 0.5,
+              "main": true
+            },
+            {
+              "name": "Carolina Panthers",
+              "price": -112,
+              "point": -0.5,
+              "main": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "unmatched_bookmakers": []
+}

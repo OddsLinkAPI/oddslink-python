@@ -1,0 +1,41 @@
+[
+  {
+    "id": "soccer:crystalpalace-nottinghamforest:2026-10-11",
+    "sport_key": "soccer",
+    "sport_title": "Soccer",
+    "commence_time": 1791723600,
+    "is_live": false,
+    "status": "scheduled",
+    "home_team": "Crystal Palace",
+    "away_team": "Nottingham Forest",
+    "bookmakers": [
+      {
+        "key": "betmgm",
+        "title": "BetMGM",
+        "link": "https://sports.nj.betmgm.com/en/sports/events/crystal-palace-nottingham-forest-2:7865814",
+        "last_update": 1791670011,
+        "markets": [
+          {
+            "key": "spreads",
+            "last_update": 1791670011,
+            "outcomes": [
+              {
+                "name": "Nottingham Forest",
+                "price": 2.45,
+                "point": -0.5,
+                "main": true
+              },
+              {
+                "name": "Crystal Palace",
+                "price": 1.48,
+                "point": 0.5,
+                "main": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "unmatched_bookmakers": []
+  }
+]

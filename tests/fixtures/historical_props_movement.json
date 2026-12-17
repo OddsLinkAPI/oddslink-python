@@ -1,0 +1,45 @@
+{
+  "id": "nfl:atlantafalcons-carolinapanthers:2026-10-04",
+  "sport_key": "nfl",
+  "sport_title": "NFL",
+  "commence_time": "2026-10-04T17:00:00.000Z",
+  "is_live": false,
+  "home_team": "Atlanta Falcons",
+  "away_team": "Carolina Panthers",
+  "capture_started_at": "2026-10-04T16:00:00.000Z",
+  "status": "recorded",
+  "props": [
+    {
+      "bookmaker": {
+        "key": "draftkings",
+        "title": "DraftKings",
+        "last_update": "2026-10-04T16:59:40.125Z"
+      },
+      "player": "Example Quarterback",
+      "stat": "player_pass_yds",
+      "point": 249.5,
+      "points": [
+        {
+          "checkpoint": "move",
+          "main": true,
+          "status": "recorded",
+          "recorded_at": "2026-10-04T16:59:41.250Z",
+          "outcomes": [
+            {
+              "name": "Over",
+              "price": -110,
+              "last_update": "2026-10-04T16:59:40.125Z"
+            },
+            {
+              "name": "Under",
+              "price": -110,
+              "last_update": "2026-10-04T16:59:40.125Z"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "coverage": [],
+  "unmatched_bookmakers": []
+}

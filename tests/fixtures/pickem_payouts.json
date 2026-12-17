@@ -1,0 +1,25 @@
+[
+  {
+    "book": "prizepicks",
+    "source_url": "https://www.prizepicks.com/help-center/payouts",
+    "as_of": "2026-10-19",
+    "entries": [
+      {
+        "type": "power",
+        "picks": 2,
+        "pays": {
+          "2": 3
+        }
+      },
+      {
+        "type": "flex",
+        "picks": 2,
+        "pays": {
+          "2": 2,
+          "1": 0.5
+        }
+      }
+    ],
+    "note": "Goblin/demon lineups pay altered rates the book does not publish"
+  }
+]

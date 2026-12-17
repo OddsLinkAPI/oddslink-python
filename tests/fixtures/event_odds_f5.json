@@ -1,0 +1,83 @@
+{
+  "id": "mlb:baltimoreorioles-milwaukeebrewers:2026-09-18",
+  "sport_key": "mlb",
+  "sport_title": "MLB",
+  "commence_time": "2026-09-18T23:06:00.000Z",
+  "is_live": false,
+  "home_team": "Baltimore Orioles",
+  "away_team": "Milwaukee Brewers",
+  "bookmakers": [
+    {
+      "key": "betano",
+      "title": "Betano",
+      "last_update": "2026-09-18T18:08:59.000Z",
+      "markets": [
+        {
+          "key": "h2h",
+          "period": "f5",
+          "last_update": "2026-09-18T18:08:59.000Z",
+          "outcomes": [
+            {
+              "name": "Baltimore Orioles",
+              "price": 114
+            },
+            {
+              "name": "Milwaukee Brewers",
+              "price": -142
+            }
+          ]
+        },
+        {
+          "key": "totals",
+          "period": "f5",
+          "last_update": "2026-09-18T18:08:51.000Z",
+          "outcomes": [
+            {
+              "name": "Over",
+              "price": -120,
+              "point": 4.5,
+              "main": true
+            },
+            {
+              "name": "Under",
+              "price": -108,
+              "point": 4.5,
+              "main": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "prophetx",
+      "title": "ProphetX",
+      "last_update": null,
+      "markets": [
+        {
+          "key": "h2h",
+          "period": "f5",
+          "last_update": null,
+          "outcomes": [
+            {
+              "name": "Baltimore Orioles",
+              "price": 118,
+              "size": {
+                "kind": "resting_depth",
+                "amount": 850
+              }
+            },
+            {
+              "name": "Milwaukee Brewers",
+              "price": -132,
+              "size": {
+                "kind": "resting_depth",
+                "amount": 600
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "unmatched_bookmakers": []
+}

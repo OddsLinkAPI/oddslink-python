@@ -1,0 +1,24 @@
+{
+  "events": [
+    {
+      "id": "nfl:buffalobills-losangeleschargers:2026-09-27",
+      "sport_key": "nfl",
+      "sport_title": "NFL",
+      "home_team": "Buffalo Bills",
+      "away_team": "Los Angeles Chargers",
+      "commence_time": null,
+      "status": "archived",
+      "history_ambiguous": true,
+      "stored_commence_times": [
+        "2026-09-27T17:00:00.000Z",
+        "2026-09-27T20:00:00.000Z"
+      ],
+      "score": {
+        "home": 27,
+        "away": 24
+      }
+    }
+  ],
+  "next_cursor": null,
+  "archive_from": "2026-09-01T00:00:00.000Z"
+}
